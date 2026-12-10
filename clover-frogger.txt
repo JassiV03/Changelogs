@@ -1,0 +1,15 @@
+==================================================
+                    CHANGELOG
+==================================================
+Device   : Nothing Phone (4a) (frogger)
+Build    : Initial Build
+Base     : The Clover Project 4.3 (Android 17) [OFFICIAL]
+Firmware : Included (Frogger-C5.0-261023-2145)
+==================================================
+WORKING:
+- Mobile Data
+- Wi-Fi
+- Camera
+- GPS
+- Glyph
+==================================================
